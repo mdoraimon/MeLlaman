@@ -1,0 +1,21 @@
+{
+  "name": "Me llaman",
+  "short_name": "Me llaman",
+  "description": "Programa una llamada simulada desde tu móvil.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101c2c",
+  "theme_color": "#101c2c",
+  "categories": ["utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

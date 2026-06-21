@@ -1,0 +1,9 @@
+<resources>
+    <color name="navy">#101C2C</color>
+    <color name="navy_light">#182A40</color>
+    <color name="green">#34C759</color>
+    <color name="red">#FF453A</color>
+    <color name="cream">#F4F1EA</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="muted">#AEB8C4</color>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Me llaman</string>
+    <string name="incoming_call">Llamada entrante</string>
+    <string name="answer">Responder</string>
+    <string name="decline">Rechazar</string>
+    <string name="cancel">Cancelar</string>
+</resources>
